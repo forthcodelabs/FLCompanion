@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="144" height="144" role="img" aria-label="FLCompanion logo">
+  <defs>
+    <clipPath id="shield">
+      <path d="M54,26 L78,34 L78,54 C78,68 67.5,78.5 54,84 C40.5,78.5 30,68 30,54 L30,34 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="18" fill="#FFFFFF"/>
+  <g clip-path="url(#shield)">
+    <path fill="#4285F4" d="M28,24h26v29h-26z"/>
+    <path fill="#EA4335" d="M54,24h26v29h-26z"/>
+    <path fill="#FBBC05" d="M54,53h26v33h-26z"/>
+    <path fill="#34A853" d="M28,53h26v33h-26z"/>
+  </g>
+  <path fill="#FFFFFF" d="M50.5,41.5 h7 v8 h8 v7 h-8 v8 h-7 v-8 h-8 v-7 h8 z"/>
+</svg>
